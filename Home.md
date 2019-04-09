@@ -1,13 +1,13 @@
 Welcome to the vpp wiki!
 
-## Guides
+# Guides
 - [How to connect to VPP API via socket](#how-to-vpp-socket-api)
 - [How to retrieve stats from VPP](#how-to-vpp-stats)
 
-## Troubleshooting
+# Troubleshooting
 - ...
 
-### <a id="how-to-vpp-socket-api"></a>How to connect to VPP API via socket
+## <a id="how-to-vpp-socket-api"></a>How to connect to VPP API via socket
 
 Add following section to your VPP config file (by default at `/etc/vpp/startup.conf`):
 
@@ -27,7 +27,7 @@ socksvr {
 }
 ```
 
-### <a id="how-to-vpp-stats"></a>How to retrieve stats from VPP
+## <a id="how-to-vpp-stats"></a>How to retrieve stats from VPP
 
 Add following section to your VPP config file (by default at `/etc/vpp/startup.conf`):
 
